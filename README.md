@@ -1,4 +1,4 @@
-# 🍲 FlavorWorld - Recipe Social Network
+# 🍲 FlavorWorld App - Recipe Social Network
 
 > **A modern social network for sharing recipes, connecting food lovers, and building culinary communities**
 
@@ -107,8 +107,8 @@ FlavorWorld is a full-stack mobile application that combines the love of cooking
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/flavorworld.git
-   cd flavorworld
+   git clone https://github.com/LirChen/Flavor_World_Final_Project.git
+   cd Flavor_World_Final_Project
    ```
 
 2. **Setup Backend Server**
@@ -118,6 +118,7 @@ FlavorWorld is a full-stack mobile application that combines the love of cooking
    
    # Install server dependencies
    npm install socket.io express mongoose cors multer dotenv nodemailer
+   
    ```
 
 3. **Setup Client**
@@ -127,6 +128,7 @@ FlavorWorld is a full-stack mobile application that combines the love of cooking
    
    # Install client dependencies
    npm install socket.io-client expo-modules-core expo-document-picker nodemailer
+
    ```
 
 4. **Environment Setup**
@@ -146,21 +148,38 @@ FlavorWorld is a full-stack mobile application that combines the love of cooking
    
    # Or use MongoDB Atlas (update MONGODB_URI in .env)
    ```
+6. **Change IP Addresses in the Services**
+   - authService
+   - chatService
+   - GroupService
+   - NotificationService
+   - recipeService
+   - statisticsService
+   - UserService
 
-6. **Run the Backend Server**
+7. **Run the Backend Server**
    ```bash
    # From server directory
    cd server
    node index.js
    ```
 
-7. **Run the React Native App**
+8. **Update the Expo Version**
+   ```bash
+   # From main directory directory
+   cd ..
+   npm install expo@^54.0.0
+   npx expo install --fix
+   npx expo-doctor
+   ```
+
+9. **Run the React Native App**
    ```bash
    # Open new terminal, navigate to main directory
    npx expo start -c
    ```
 
-8. **Open the app**
+10. **Open the app**
    - 📱 Scan QR code with Expo Go app
    - 🤖 Press 'a' for Android emulator
    - 🍎 Press 'i' for iOS simulator
@@ -265,14 +284,6 @@ flavorworld/
 └── 📖 README.md                 # This file
 ```
 
-### **Available Scripts**
-```bash
-npm start          # Start Expo development server
-npm run android    # Run on Android emulator
-npm run ios        # Run on iOS simulator
-npm run web        # Run in web browser
-```
-
 ### **Environment Variables**
 | Variable | Description | Required |
 |----------|-------------|----------|
@@ -284,93 +295,6 @@ npm run web        # Run in web browser
 
 ---
 
-## 🧪 Testing
-
-### **Manual Testing**
-1. **User Authentication**
-   - Register new account
-   - Login with credentials
-   - Password reset flow
-
-2. **Recipe Management**
-   - Create recipe with image
-   - Edit existing recipe
-   - Delete recipe
-   - Like/unlike recipes
-
-3. **Group Features**
-   - Create public/private groups
-   - Join/leave groups
-   - Post recipes in groups
-   - Manage group members
-
-4. **Chat Functionality**
-   - Send private messages
-   - Create group chats
-   - Real-time message delivery
-   - Read receipts
-
-### **Performance Testing**
-- Image upload handling (max 5MB)
-- Real-time message delivery
-- Database query optimization
-- Socket.IO connection stability
-
----
-
-## 📦 Dependencies
-
-### **Frontend**
-- **React Native 0.79.2** - Mobile app framework
-- **Expo ~53.0.9** - Development platform
-- **React Navigation** - Navigation library
-- **Socket.IO Client** - Real-time communication
-- **D3.js** - Data visualization
-- **Axios** - HTTP client
-
-### **Backend**
-- **Express 5.1.0** - Web framework
-- **Socket.IO 4.8.1** - Real-time engine
-- **Mongoose 8.15.1** - MongoDB ODM
-- **Multer** - File upload handling
-- **bcryptjs** - Password hashing
-- **nodemailer** - Email service
-- **jsonwebtoken** - JWT authentication
-
----
-
-## 🚀 Deployment
-
-### **Backend Deployment**
-1. **Environment Setup**
-   ```bash
-   # Production environment variables
-   NODE_ENV=production
-   MONGODB_URI=mongodb+srv://your-atlas-connection
-   PORT=3000
-   ```
-
-2. **Deploy to Heroku/Railway/Vercel**
-   ```bash
-   # Example for Heroku
-   git push heroku main
-   ```
-
-### **Frontend Deployment**
-1. **Build for Production**
-   ```bash
-   expo build:android
-   expo build:ios
-   ```
-
-2. **Submit to App Stores**
-   ```bash
-   expo submit:android
-   expo submit:ios
-   ```
-
----
-
 ## 🤝 Contributing
 
 1. **Fork the repository**
@@ -378,13 +302,6 @@ npm run web        # Run in web browser
 3. **Commit changes** (`git commit -m 'Add amazing feature'`)
 4. **Push to branch** (`git push origin feature/amazing-feature`)
 5. **Open a Pull Request**
-
-### **Development Guidelines**
-- Follow React Native best practices
-- Write clean, documented code
-- Test all features before submitting
-- Follow the existing code style
-- Update documentation as needed
 
 ---
 
